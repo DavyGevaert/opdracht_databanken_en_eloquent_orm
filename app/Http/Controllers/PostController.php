@@ -15,7 +15,7 @@ class PostController extends Controller
     }
 
     public function details($id){
-        $post = DB::table('posts')->where('rowid', $id)->first();
+        $post = Post::where('rowid', $id)->first();
 
 
         return view('posts.show', [ 'post' => $post ]);
